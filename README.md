@@ -17,7 +17,7 @@ Phase 0 contract spike. The initial transport is local STDIO MCP. Remote Streama
 
 ## Requirements
 
-- Node.js 20+
+- Node.js 22.13+
 - pnpm 11+
 
 ## Development
